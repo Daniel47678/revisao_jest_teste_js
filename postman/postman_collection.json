@@ -1,0 +1,1127 @@
+{
+  "info": {
+    "name": "Exercícios JavaScript - API",
+    "description": "Coleção de rotas para testes dos exercícios de JavaScript",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Variáveis",
+      "item": [
+        {
+          "name": "GET - Let (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/variaveis/let",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "variaveis", "let"]
+            }
+          }
+        },
+        {
+          "name": "POST - Let (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"idade\": 25,\n  \"anoAtual\": 2026\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/variaveis/let",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "variaveis", "let"]
+            }
+          }
+        },
+        {
+          "name": "GET - Const (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/variaveis/const",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "variaveis", "const"]
+            }
+          }
+        },
+        {
+          "name": "POST - Const (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"raio\": 7\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/variaveis/const",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "variaveis", "const"]
+            }
+          }
+        },
+        {
+          "name": "GET - Var (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/variaveis/var",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "variaveis", "var"]
+            }
+          }
+        },
+        {
+          "name": "POST - Var (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"João\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/variaveis/var",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "variaveis", "var"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Operadores Aritméticos",
+      "item": [
+        {
+          "name": "GET - Soma (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/soma",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "soma"]
+            }
+          }
+        },
+        {
+          "name": "POST - Soma (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 25,\n  \"b\": 10\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/soma",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "soma"]
+            }
+          }
+        },
+        {
+          "name": "GET - Subtração (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/subtracao",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "subtracao"]
+            }
+          }
+        },
+        {
+          "name": "POST - Subtração (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 50,\n  \"b\": 20\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/subtracao",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "subtracao"]
+            }
+          }
+        },
+        {
+          "name": "GET - Multiplicação (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/multiplicacao",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "multiplicacao"]
+            }
+          }
+        },
+        {
+          "name": "POST - Multiplicação (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 8,\n  \"b\": 7\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/multiplicacao",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "multiplicacao"]
+            }
+          }
+        },
+        {
+          "name": "GET - Divisão (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/divisao",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "divisao"]
+            }
+          }
+        },
+        {
+          "name": "POST - Divisão (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 100,\n  \"b\": 4\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/divisao",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "divisao"]
+            }
+          }
+        },
+        {
+          "name": "GET - Resto (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/resto",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "resto"]
+            }
+          }
+        },
+        {
+          "name": "GET - Potência (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/potencia",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "potencia"]
+            }
+          }
+        },
+        {
+          "name": "GET - Raiz (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/aritmeticos/raiz",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "aritmeticos", "raiz"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Estruturas Condicionais",
+      "item": [
+        {
+          "name": "GET - If Simples (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/if-simples",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "if-simples"]
+            }
+          }
+        },
+        {
+          "name": "POST - If Simples (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"numero\": -5\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/if-simples",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "if-simples"]
+            }
+          }
+        },
+        {
+          "name": "GET - If Composto (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/if-composto",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "if-composto"]
+            }
+          }
+        },
+        {
+          "name": "POST - If Composto (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"numero\": 42\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/if-composto",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "if-composto"]
+            }
+          }
+        },
+        {
+          "name": "GET - Ternário (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/ternario",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "ternario"]
+            }
+          }
+        },
+        {
+          "name": "POST - Ternário (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"idade\": 15\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/ternario",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "ternario"]
+            }
+          }
+        },
+        {
+          "name": "GET - If Básico (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/if-basico",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "if-basico"]
+            }
+          }
+        },
+        {
+          "name": "POST - If Básico (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nota\": 9.5\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/condicionais/if-basico",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "condicionais", "if-basico"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Operadores Relacionais",
+      "item": [
+        {
+          "name": "GET - Maior (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/maior",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "maior"]
+            }
+          }
+        },
+        {
+          "name": "POST - Maior (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 30,\n  \"b\": 20\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/maior",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "maior"]
+            }
+          }
+        },
+        {
+          "name": "GET - Menor (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/menor",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "menor"]
+            }
+          }
+        },
+        {
+          "name": "POST - Menor (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 10,\n  \"b\": 25\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/menor",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "menor"]
+            }
+          }
+        },
+        {
+          "name": "GET - Maior Igual (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/maior-igual",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "maior-igual"]
+            }
+          }
+        },
+        {
+          "name": "POST - Maior Igual (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 15,\n  \"b\": 15\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/maior-igual",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "maior-igual"]
+            }
+          }
+        },
+        {
+          "name": "GET - Menor Igual (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/menor-igual",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "menor-igual"]
+            }
+          }
+        },
+        {
+          "name": "POST - Menor Igual (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 8,\n  \"b\": 10\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/menor-igual",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "menor-igual"]
+            }
+          }
+        },
+        {
+          "name": "GET - Igual (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/igual",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "igual"]
+            }
+          }
+        },
+        {
+          "name": "POST - Igual (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 42,\n  \"b\": 42\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/igual",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "igual"]
+            }
+          }
+        },
+        {
+          "name": "GET - Diferente (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/diferente",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "diferente"]
+            }
+          }
+        },
+        {
+          "name": "POST - Diferente (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 10,\n  \"b\": 20\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/relacionais/diferente",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "relacionais", "diferente"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Operadores Lógicos",
+      "item": [
+        {
+          "name": "GET - AND (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/logicos/and",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "logicos", "and"]
+            }
+          }
+        },
+        {
+          "name": "POST - AND (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 25,\n  \"b\": 10,\n  \"limite\": 30\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/logicos/and",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "logicos", "and"]
+            }
+          }
+        },
+        {
+          "name": "GET - OR (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/logicos/or",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "logicos", "or"]
+            }
+          }
+        },
+        {
+          "name": "POST - OR (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 5,\n  \"b\": 10,\n  \"limite\": 8\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/logicos/or",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "logicos", "or"]
+            }
+          }
+        },
+        {
+          "name": "GET - NOT (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/logicos/not",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "logicos", "not"]
+            }
+          }
+        },
+        {
+          "name": "POST - NOT (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"a\": 10,\n  \"b\": 10\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/logicos/not",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "logicos", "not"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Switch",
+      "item": [
+        {
+          "name": "GET - Dia da Semana (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/switch/dia-semana",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "switch", "dia-semana"]
+            }
+          }
+        },
+        {
+          "name": "POST - Dia da Semana (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dia\": 5\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/switch/dia-semana",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "switch", "dia-semana"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. Laços de Repetição",
+      "item": [
+        {
+          "name": "GET - While (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/while",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "while"]
+            }
+          }
+        },
+        {
+          "name": "POST - While (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"limite\": 10\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/while",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "while"]
+            }
+          }
+        },
+        {
+          "name": "GET - Do-While (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/do-while",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "do-while"]
+            }
+          }
+        },
+        {
+          "name": "POST - Do-While (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"limite\": 8\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/do-while",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "do-while"]
+            }
+          }
+        },
+        {
+          "name": "GET - For (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/for",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "for"]
+            }
+          }
+        },
+        {
+          "name": "POST - For (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"limite\": 15\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/for",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "for"]
+            }
+          }
+        },
+        {
+          "name": "GET - Map (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/map",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "map"]
+            }
+          }
+        },
+        {
+          "name": "POST - Map (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"numeros\": [1, 2, 3, 4, 5],\n  \"multiplicador\": 3\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/map",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "map"]
+            }
+          }
+        },
+        {
+          "name": "GET - ForEach (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/foreach",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "foreach"]
+            }
+          }
+        },
+        {
+          "name": "POST - ForEach (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"elementos\": [\"X\", \"Y\", \"Z\", \"W\"]\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/lacos/foreach",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "lacos", "foreach"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "8. Vetores",
+      "item": [
+        {
+          "name": "GET - Busca em Vetor (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/vetores/busca",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "vetores", "busca"]
+            }
+          }
+        },
+        {
+          "name": "POST - Busca em Vetor (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"numeros\": [10, 25, 30, 45, 60, 75, 90],\n  \"busca\": 45\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/vetores/busca",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "vetores", "busca"]
+            }
+          }
+        },
+        {
+          "name": "GET - Soma de Vetor (valores fixos)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/vetores/soma",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "vetores", "soma"]
+            }
+          }
+        },
+        {
+          "name": "POST - Soma de Vetor (com parâmetros)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"numeros\": [5, 10, 15, 20, 25, 30]\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/vetores/soma",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["api", "vetores", "soma"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

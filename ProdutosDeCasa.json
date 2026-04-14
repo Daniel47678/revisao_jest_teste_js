@@ -1,0 +1,42 @@
+[
+{
+        "id": "1",
+        "nome": "pasta de dente colgate",
+        "cor": "branca",
+        "descricao": "pasta para aplicar na escova de dentes",
+        "preco": "R$ 4,50",
+        "peso": "120g"
+    },
+    {
+        "id": "2",
+        "nome": "playstation 4 slim",
+        "cor": "preto",
+        "descricao": "videogame da sétima geração da sony",
+        "preco": "R$ 1.500,00",
+        "peso": "2,1kg"
+    },
+    {
+        "id": "3",
+        "nome": "detergente ype",
+        "cor": "amarelo",
+        "descricao": "limpeza de utensílios domésticos",
+        "preco": "R$ 7,00",
+        "peso": "510g"
+    },
+    {
+        "id": "4",
+        "nome": "sabao em pó OMO",
+        "cor": "azul",
+        "descricao": "limpa roupas",
+        "preco": "R$ 20,00",
+        "peso": "1kg"
+    },
+    {
+        "id": "5",
+        "nome": "inseticida SBP",
+        "cor": "laranja",
+        "descricao": "veneno para insetos pequenos",
+        "preco": "R$ 9,70",
+        "volume": "285ml"
+    }
+]

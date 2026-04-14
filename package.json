@@ -1,0 +1,17 @@
+{
+  "name": "exercicios-javascript",
+  "version": "1.0.0",
+  "description": "Servidor com rotas para exercícios JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1",
+    "jest": "^30.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
